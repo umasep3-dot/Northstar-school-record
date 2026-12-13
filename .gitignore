@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+school_records.db
+.pytest_cache/
